@@ -1,0 +1,6 @@
+attempt 1: size=214911428 03:43:41
+curl: (18) transfer closed with 22641919 bytes remaining to read
+attempt 2: size=264231110 03:58:09
+COMPLETE size=286873029 after 2 resumes
+-rw-rw---- 1 root nogroup 286873029 Dec  8 04:05 chembl_36_chemreps.txt.gz
+f9c2fa730ac5000da9b0c0d4033c99bfd8fe2b99950f19df1d842c6e73dd7cc4  chembl_36_chemreps.txt.gz

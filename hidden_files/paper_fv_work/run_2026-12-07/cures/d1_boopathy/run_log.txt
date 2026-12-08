@@ -1,0 +1,40 @@
+== TOY SANITY CHECKS ==
+toy1 truth-blind random filter (retain 30%): V=1.737 (expect -log2(0.30)=1.737), FV bits=-0.0040 (expect ~0)
+toy2 label permutation: V unchanged exactly (volume is label-blind) OK
+toy3 I_disc: 1/8 -> 3.000 bits exactly; 8/8 -> 0.000 bits exactly OK
+
+Panel 1: post=23710 struct-post=23675 struct-pre=55525
+
+== REPRODUCTION OF DEPOSITED FV NUMBERS (gate) ==
+  desc MolWt                   recomputed=+0.5919 deposited=+0.5919 OK
+  desc MolLogP                 recomputed=+0.2092 deposited=+0.2092 OK
+  desc TPSA                    recomputed=+0.6973 deposited=+0.6973 OK
+  desc NumHDonors              recomputed=+0.2383 deposited=+0.2383 OK
+  desc NumHAcceptors           recomputed=+0.5384 deposited=+0.5384 OK
+  desc NumRotatableBonds       recomputed=+0.2821 deposited=+0.2821 OK
+  desc RingCount               recomputed=+0.4653 deposited=+0.4653 OK
+  desc NumAromaticRings        recomputed=+0.2183 deposited=+0.2183 OK
+  desc FractionCSP3            recomputed=+0.0639 deposited=+0.0639 OK
+  desc HeavyAtomCount          recomputed=+0.5164 deposited=+0.5164 OK
+  desc QED                     recomputed=+0.4396 deposited=+0.4396 OK
+  desc LipinskiViolations      recomputed=+0.0010 deposited=+0.0010 OK
+  rule lipinski_ro5            recomputed=-0.3161 deposited=-0.3161 OK
+  rule mw_le500                recomputed=-0.3241 deposited=-0.3241 OK
+  rule qed_ge05                recomputed=-0.3847 deposited=-0.3847 OK
+  rule veber                   recomputed=-0.0017 deposited=-0.0017 OK
+  rule leadlike                recomputed=-1.4674 deposited=-1.4674 OK
+reproduction gate: PASS (worst |diff|=0.00e+00)
+
+== TASK-LEVEL I_disc (Panel 1, 19 structure arms) ==
+arms fitting training era (bits_pre>0): 12 of 19
+  generalise := bits_post>0      fit=12 fit&gen=12 I_disc=0.0 bits
+  generalise := p'_post<=0.20    fit=12 fit&gen=2 I_disc=2.585 bits
+  generalise := p'_post<=0.1877  fit=12 fit&gen=1 I_disc=3.585 bits
+  generalise := p'_post<=0.15    fit=12 fit&gen=1 I_disc=3.585 bits
+
+== RANK AGREEMENT (Panel 1) ==
+Spearman(volume_bits, FV bits), all 26 arms: rho=-0.335 p=0.094
+Spearman, sigma>=0.5 subset (20 arms): rho=+0.367 p=0.11
+largest V: potent_ge2 V=11.211 FV=-3.384
+largest FV: holdout structure + target (honest) FV=+1.206 V=0.833
+smallest FV: potent_ge2 FV=-3.384 V=11.211

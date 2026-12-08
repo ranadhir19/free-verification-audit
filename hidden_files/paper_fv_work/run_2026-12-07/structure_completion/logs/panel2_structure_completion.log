@@ -1,0 +1,18 @@
+structure-resolved post edges: 10896 of 10922 (0.9976)
+structure-resolved pre edges: 42057 of 42082 (0.9994)
+oracle: AUC=0.6951 bits=+1.023
+rule lipinski_ro5   rho=0.2496 sigma=0.6821 bits=-0.138 p'=0.2779
+rule mw_le500       rho=0.1682 sigma=0.7448 bits=-0.159 p'=0.2809
+rule qed_ge05       rho=0.4207 sigma=0.5508 bits=-0.073 p'=0.2690
+rule veber          rho=0.0811 sigma=0.8385 bits=-0.132 p'=0.2772
+rule leadlike       rho=0.9278 sigma=0.0695 bits=-0.056 p'=0.2667
+holdout train (struct pre): 42057; test (struct post): 10896
+structure_only: AUCtr=0.6345 AUCte=0.5981 honest bits=+0.378 p'=0.2121 | oracle bits=+0.409
+structure_target: AUCtr=0.7040 AUCte=0.6739 honest bits=+0.870 p'=0.1606 | oracle bits=+0.929
+panel2 static bar at pc=0.0882: rho*=0.7233 bits=1.8535
+{
+  "post_resolution_rate": 0.9976194836110602,
+  "pre_resolution_rate": 0.9994059217717789,
+  "p_error_struct_basis": 0.2591776798825257
+}
+PANEL2 STRUCTURE COMPLETION — MEASUREMENT DONE

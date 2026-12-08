@@ -1,0 +1,7 @@
+panel2 distinct molecules: 45051
+already in deposited smiles.csv: 843
+missing set: 44208
+missing molecules with canonical_smiles in chemreps: 44157
+missing molecules NOT found / empty SMILES: 51
+wrote /home/hatch/workspace/goals/10-journal-papers-submitted-to-good-journals/hidden_files/paper_fv_work/run_2026-12-07/structure_completion/data/smiles_p2_missing.csv
+wrote panel2_molecule_sets.json

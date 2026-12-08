@@ -1,0 +1,13 @@
+This package is licensed under the Creative Commons Attribution 4.0
+International Licence (CC BY 4.0).
+
+You are free to share and adapt the material for any purpose, including
+commercially, provided you give appropriate credit to the author
+(Ranadhir Ghosh, ORCID 0009-0001-5439-4258), provide a link to the
+licence, and indicate if changes were made.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Note: the underlying ChEMBL release 36 data (European Bioinformatics
+Institute, EMBL-EBI) is a public resource subject to its own terms;
+see https://www.ebi.ac.uk/chembl/ for details.

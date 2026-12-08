@@ -1,0 +1,750 @@
+{
+  "toy_checks": "PASS (see run log)",
+  "reproduction_gate": "PASS",
+  "task_level_panel1": {
+    "bits_post>0": {
+      "n_fit": 12,
+      "n_fit_and_gen": 12,
+      "i_disc_bits": 0.0
+    },
+    "p'_post<=0.20": {
+      "n_fit": 12,
+      "n_fit_and_gen": 2,
+      "i_disc_bits": 2.584962500721156
+    },
+    "p'_post<=0.1877": {
+      "n_fit": 12,
+      "n_fit_and_gen": 1,
+      "i_disc_bits": 3.584962500721156
+    },
+    "p'_post<=0.15": {
+      "n_fit": 12,
+      "n_fit_and_gen": 1,
+      "i_disc_bits": 3.584962500721156
+    }
+  },
+  "arms_panel1": [
+    {
+      "arm": "desc MolWt",
+      "bits_pre": 0.273275770959513,
+      "bits_post": 0.5918524620012203,
+      "p_prime_post": 0.20268006700167504
+    },
+    {
+      "arm": "desc MolLogP",
+      "bits_pre": 0.10272642837652275,
+      "bits_post": 0.20917007026494483,
+      "p_prime_post": 0.24892159350418674
+    },
+    {
+      "arm": "desc TPSA",
+      "bits_pre": 0.4219924194340281,
+      "bits_post": 0.6972832626472761,
+      "p_prime_post": 0.1911266013564431
+    },
+    {
+      "arm": "desc NumHDonors",
+      "bits_pre": 0.18459326103653387,
+      "bits_post": 0.2383388439122615,
+      "p_prime_post": 0.24516081548539045
+    },
+    {
+      "arm": "desc NumHAcceptors",
+      "bits_pre": 0.2772524643594385,
+      "bits_post": 0.538361335496851,
+      "p_prime_post": 0.2087378640776699
+    },
+    {
+      "arm": "desc NumRotatableBonds",
+      "bits_pre": 0.31192429892984436,
+      "bits_post": 0.28210111800687104,
+      "p_prime_post": 0.23959083705517936
+    },
+    {
+      "arm": "desc RingCount",
+      "bits_pre": 0.10802897643790656,
+      "bits_post": 0.4652573948220748,
+      "p_prime_post": 0.21723066588294568
+    },
+    {
+      "arm": "desc NumAromaticRings",
+      "bits_pre": -0.02828561107022572,
+      "bits_post": 0.2183278887128673,
+      "p_prime_post": 0.2477367192393099
+    },
+    {
+      "arm": "desc FractionCSP3",
+      "bits_pre": 0.12524675823931025,
+      "bits_post": 0.06389938563274142,
+      "p_prime_post": 0.26821887351778656
+    },
+    {
+      "arm": "desc HeavyAtomCount",
+      "bits_pre": 0.19932175246841757,
+      "bits_post": 0.5164334556386593,
+      "p_prime_post": 0.21125938281901585
+    },
+    {
+      "arm": "desc QED",
+      "bits_pre": 0.22112914444776238,
+      "bits_post": 0.43956326476254126,
+      "p_prime_post": 0.22027432101008265
+    },
+    {
+      "arm": "desc LipinskiViolations",
+      "bits_pre": -4.8920606735735485e-05,
+      "bits_post": 0.0010022365320302685,
+      "p_prime_post": 0.2768619494462761
+    },
+    {
+      "arm": "rule lipinski_ro5",
+      "bits_pre": -0.16469814331214466,
+      "bits_post": -0.3161427126314118,
+      "p_prime_post": 0.3229488191802455
+    },
+    {
+      "arm": "rule mw_le500",
+      "bits_pre": -0.11134247359699366,
+      "bits_post": -0.32414554952046226,
+      "p_prime_post": 0.3241629074274096
+    },
+    {
+      "arm": "rule qed_ge05",
+      "bits_pre": -0.14139587482424837,
+      "bits_post": -0.3846775690091993,
+      "p_prime_post": 0.33342198581560284
+    },
+    {
+      "arm": "rule veber",
+      "bits_pre": -0.03200922268066523,
+      "bits_post": -0.0017274445009465792,
+      "p_prime_post": 0.2772409196934355
+    },
+    {
+      "arm": "rule leadlike",
+      "bits_pre": -0.8385022037963418,
+      "bits_post": -1.4674148197566048,
+      "p_prime_post": 0.5144329896907216
+    },
+    {
+      "arm": "holdout structure only",
+      "bits_pre": 0.4337313516815612,
+      "bits_post": 0.37897571762919735,
+      "p_prime_post": 0.2275719534598898
+    },
+    {
+      "arm": "holdout structure + target",
+      "bits_pre": 1.2292276456030524,
+      "bits_post": 1.206058886456204,
+      "p_prime_post": 0.1424164911224797
+    }
+  ],
+  "spearman_panel1": {
+    "all": -0.33538461538461534,
+    "all_p": 0.09394617487906183,
+    "sigma_ge_half": 0.3669172932330827,
+    "sigma_ge_half_p": 0.111535199402392
+  },
+  "rows": [
+    {
+      "panel": 1,
+      "family": "relational",
+      "constraint": "potent_ge1",
+      "rho": 0.988883813004416,
+      "sigma": 0.0018666511112407397,
+      "fv_bits": -2.574137799599504,
+      "p_prime": 0.6952380952380952,
+      "ret_total": 105,
+      "basis_n": 23710,
+      "volume_bits": 7.818962524703248
+    },
+    {
+      "panel": 1,
+      "family": "relational",
+      "constraint": "potent_ge2",
+      "rho": 0.9987817877265114,
+      "sigma": 0.00011666569445254623,
+      "fv_bits": -3.3843132407194343,
+      "p_prime": 0.8,
+      "ret_total": 10,
+      "basis_n": 23710,
+      "volume_bits": 11.211279947482009
+    },
+    {
+      "panel": 1,
+      "family": "relational",
+      "constraint": "potent_ge3",
+      "rho": 0.9996954469316278,
+      "sigma": 0.0,
+      "fv_bits": null,
+      "p_prime": 1.0,
+      "ret_total": 2,
+      "basis_n": 23710,
+      "volume_bits": 13.53320804236937
+    },
+    {
+      "panel": 1,
+      "family": "relational",
+      "constraint": "mol_seen",
+      "rho": 0.9837064108420892,
+      "sigma": 0.002158315347372105,
+      "fv_bits": -2.9163268614916795,
+      "p_prime": 0.7430555555555556,
+      "ret_total": 144,
+      "basis_n": 23710,
+      "volume_bits": 7.363283040927058
+    },
+    {
+      "panel": 1,
+      "family": "relational",
+      "constraint": "tgt_hr_ge50",
+      "rho": 0.4712958733059236,
+      "sigma": 0.9574170215248207,
+      "fv_bits": 0.8566868679397768,
+      "p_prime": 0.17460397284385215,
+      "ret_total": 19885,
+      "basis_n": 23710,
+      "volume_bits": 0.2538151006767965
+    },
+    {
+      "panel": 1,
+      "family": "relational",
+      "constraint": "tgt_hr_ge70",
+      "rho": 0.4991624790619765,
+      "sigma": 0.9115090707577437,
+      "fv_bits": 0.8639143652973953,
+      "p_prime": 0.17388316151202748,
+      "ret_total": 18915,
+      "basis_n": 23710,
+      "volume_bits": 0.32596488643263194
+    },
+    {
+      "panel": 1,
+      "family": "relational",
+      "constraint": "both",
+      "rho": 0.996345363179534,
+      "sigma": 0.0008166598611678236,
+      "fv_bits": -2.16192081938303,
+      "p_prime": 0.631578947368421,
+      "ret_total": 38,
+      "basis_n": 23710,
+      "volume_bits": 9.285280528925785
+    },
+    {
+      "panel": 1,
+      "family": "descriptor (best cut)",
+      "constraint": "MolWt",
+      "rho": 0.6678865507776761,
+      "sigma": 0.5005550037973944,
+      "fv_bits": 0.5918524620012203,
+      "p_prime": 0.20268006700167504,
+      "ret_total": 10746,
+      "basis_n": 23675,
+      "volume_bits": 1.1395646825359922
+    },
+    {
+      "panel": 1,
+      "family": "descriptor (best cut)",
+      "constraint": "MolLogP",
+      "rho": 0.5512351326623971,
+      "sigma": 0.5187824969328737,
+      "fv_bits": 0.20917007026494483,
+      "p_prime": 0.24892159350418674,
+      "ret_total": 11823,
+      "basis_n": 23675,
+      "volume_bits": 1.0017682703841198
+    },
+    {
+      "panel": 1,
+      "family": "descriptor (best cut)",
+      "constraint": "TPSA",
+      "rho": 0.6906068923452272,
+      "sigma": 0.5016650113921832,
+      "fv_bits": 0.6972832626472761,
+      "p_prime": 0.1911266013564431,
+      "ret_total": 10616,
+      "basis_n": 23675,
+      "volume_bits": 1.1571241498729163
+    },
+    {
+      "panel": 1,
+      "family": "descriptor (best cut)",
+      "constraint": "NumHDonors",
+      "rho": 0.4920707532784385,
+      "sigma": 0.5991704153765263,
+      "fv_bits": 0.2383388439122615,
+      "p_prime": 0.24516081548539045,
+      "ret_total": 13587,
+      "basis_n": 23675,
+      "volume_bits": 0.801137480471842
+    },
+    {
+      "panel": 1,
+      "family": "descriptor (best cut)",
+      "constraint": "NumHAcceptors",
+      "rho": 0.5279048490393412,
+      "sigma": 0.6856341648653386,
+      "fv_bits": 0.538361335496851,
+      "p_prime": 0.2087378640776699,
+      "ret_total": 14832,
+      "basis_n": 23675,
+      "volume_bits": 0.6746512766175788
+    },
+    {
+      "panel": 1,
+      "family": "descriptor (best cut)",
+      "constraint": "NumRotatableBonds",
+      "rho": 0.49283318084781946,
+      "sigma": 0.616696851083718,
+      "fv_bits": 0.28210111800687104,
+      "p_prime": 0.23959083705517936,
+      "ret_total": 13882,
+      "basis_n": 23675,
+      "volume_bits": 0.7701489916232633
+    },
+    {
+      "panel": 1,
+      "family": "descriptor (best cut)",
+      "constraint": "RingCount",
+      "rho": 0.6055199756023177,
+      "sigma": 0.5446047788748029,
+      "fv_bits": 0.4652573948220748,
+      "p_prime": 0.21723066588294568,
+      "ret_total": 11909,
+      "basis_n": 23675,
+      "volume_bits": 0.9913121506621474
+    },
+    {
+      "panel": 1,
+      "family": "descriptor (best cut)",
+      "constraint": "NumAromaticRings",
+      "rho": 0.33653552912473317,
+      "sigma": 0.7718642285447216,
+      "fv_bits": 0.2183278887128673,
+      "p_prime": 0.2477367192393099,
+      "ret_total": 17563,
+      "basis_n": 23675,
+      "volume_bits": 0.430825127776333
+    },
+    {
+      "panel": 1,
+      "family": "descriptor (best cut)",
+      "constraint": "FractionCSP3",
+      "rho": 0.33775541323574265,
+      "sigma": 0.6922357889817141,
+      "fv_bits": 0.06389938563274142,
+      "p_prime": 0.26821887351778656,
+      "ret_total": 16192,
+      "basis_n": 23675,
+      "volume_bits": 0.5480832305487995
+    },
+    {
+      "panel": 1,
+      "family": "descriptor (best cut)",
+      "constraint": "HeavyAtomCount",
+      "rho": 0.6137541933516316,
+      "sigma": 0.5524916749430391,
+      "fv_bits": 0.5164334556386593,
+      "p_prime": 0.21125938281901585,
+      "ret_total": 11990,
+      "basis_n": 23675,
+      "volume_bits": 0.9815327669415237
+    },
+    {
+      "panel": 1,
+      "family": "descriptor (best cut)",
+      "constraint": "QED",
+      "rho": 0.6302226288502593,
+      "sigma": 0.5014897470351113,
+      "fv_bits": 0.43956326476254126,
+      "p_prime": 0.22027432101008265,
+      "ret_total": 11009,
+      "basis_n": 23675,
+      "volume_bits": 1.1046809977143885
+    },
+    {
+      "panel": 1,
+      "family": "descriptor (best cut)",
+      "constraint": "LipinskiViolations",
+      "rho": 0.0012198841110094838,
+      "sigma": 0.9994742069287843,
+      "fv_bits": 0.0010022365320302685,
+      "p_prime": 0.2768619494462761,
+      "ret_total": 23658,
+      "basis_n": 23675,
+      "volume_bits": 0.0010363094141370652
+    },
+    {
+      "panel": 1,
+      "family": "descriptor oracle",
+      "constraint": "all descriptors (oracle, in-sample)",
+      "rho": 0.6982311680390363,
+      "sigma": 0.5003213179879652,
+      "fv_bits": 0.729411119305869,
+      "p_prime": 0.1877074836384331,
+      "ret_total": 10543,
+      "basis_n": 23675,
+      "volume_bits": 1.1670789828847445
+    },
+    {
+      "panel": 1,
+      "family": "canonical rule",
+      "constraint": "lipinski_ro5",
+      "rho": 0.3139676730710582,
+      "sigma": 0.5510311386341065,
+      "fv_bits": -0.3161427126314118,
+      "p_prime": 0.3229488191802455,
+      "ret_total": 13931,
+      "basis_n": 23675,
+      "volume_bits": 0.7650656039885485
+    },
+    {
+      "panel": 1,
+      "family": "canonical rule",
+      "constraint": "mw_le500",
+      "rho": 0.2220189082037206,
+      "sigma": 0.6214289887246597,
+      "fv_bits": -0.32414554952046226,
+      "p_prime": 0.3241629074274096,
+      "ret_total": 15739,
+      "basis_n": 23675,
+      "volume_bits": 0.5890205456406226
+    },
+    {
+      "panel": 1,
+      "family": "canonical rule",
+      "constraint": "qed_ge05",
+      "rho": 0.42650198231168035,
+      "sigma": 0.4392709002745808,
+      "fv_bits": -0.3846775690091993,
+      "p_prime": 0.33342198581560284,
+      "ret_total": 11280,
+      "basis_n": 23675,
+      "volume_bits": 1.0695973579569538
+    },
+    {
+      "panel": 1,
+      "family": "canonical rule",
+      "constraint": "veber",
+      "rho": 0.11192436718511745,
+      "sigma": 0.8870129111409709,
+      "fv_bits": -0.0017274445009465792,
+      "p_prime": 0.2772409196934355,
+      "ret_total": 21007,
+      "basis_n": 23675,
+      "volume_bits": 0.17249427958721733
+    },
+    {
+      "panel": 1,
+      "family": "canonical rule",
+      "constraint": "leadlike",
+      "rho": 0.9239097285757853,
+      "sigma": 0.02751650406029094,
+      "fv_bits": -1.4674148197566048,
+      "p_prime": 0.5144329896907216,
+      "ret_total": 970,
+      "basis_n": 23675,
+      "volume_bits": 4.60923586816862
+    },
+    {
+      "panel": 1,
+      "family": "holdout",
+      "constraint": "holdout structure only (honest)",
+      "rho": 0.5466605672461116,
+      "sigma": 0.5895308757375708,
+      "fv_bits": 0.37897571762919735,
+      "p_prime": 0.2275719534598898,
+      "ret_total": 13064,
+      "basis_n": 23675,
+      "volume_bits": 0.8577677296814148
+    },
+    {
+      "panel": 1,
+      "family": "holdout",
+      "constraint": "holdout structure + target (honest)",
+      "rho": 0.711344922232388,
+      "sigma": 0.6659461354209265,
+      "fv_bits": 1.206058886456204,
+      "p_prime": 0.1424164911224797,
+      "ret_total": 13292,
+      "basis_n": 23675,
+      "volume_bits": 0.8328062275510782
+    },
+    {
+      "panel": 2,
+      "family": "relational",
+      "constraint": "mol_seen",
+      "rho": 0.9936373276776246,
+      "sigma": 0.024218460397874706,
+      "fv_bits": 1.9284024239417878,
+      "p_prime": 0.08411214953271028,
+      "ret_total": 214,
+      "basis_n": 10922,
+      "volume_bits": 5.673482455073117
+    },
+    {
+      "panel": 2,
+      "family": "relational",
+      "constraint": "potent_ge1",
+      "rho": 0.9946977730646872,
+      "sigma": 0.017298900284196218,
+      "fv_bits": 1.706010002605355,
+      "p_prime": 0.0967741935483871,
+      "ret_total": 155,
+      "basis_n": 10922,
+      "volume_bits": 6.138825036200026
+    },
+    {
+      "panel": 2,
+      "family": "relational",
+      "constraint": "tgt_hr_ge70",
+      "rho": 0.11452810180275719,
+      "sigma": 0.9749165945879155,
+      "fv_bits": 0.13883227808714688,
+      "p_prime": 0.240981240981241,
+      "ret_total": 10395,
+      "basis_n": 10922,
+      "volume_bits": 0.07134730372853157
+    },
+    {
+      "panel": 2,
+      "family": "descriptor (best cut)",
+      "constraint": "MolWt",
+      "rho": 0.5995042492917847,
+      "sigma": 0.5024777006937562,
+      "fv_bits": 0.3272726371783431,
+      "p_prime": 0.21804511278195488,
+      "ret_total": 5187,
+      "basis_n": 10896,
+      "volume_bits": 1.0708263336486332
+    },
+    {
+      "panel": 2,
+      "family": "descriptor (best cut)",
+      "constraint": "MolLogP",
+      "rho": 0.5385977337110481,
+      "sigma": 0.5002477700693756,
+      "fv_bits": 0.11661774092816178,
+      "p_prime": 0.24396180490544842,
+      "ret_total": 5341,
+      "basis_n": 10896,
+      "volume_bits": 1.0286168191199365
+    },
+    {
+      "panel": 2,
+      "family": "descriptor (best cut)",
+      "constraint": "TPSA",
+      "rho": 0.6696175637393768,
+      "sigma": 0.5030971258671952,
+      "fv_bits": 0.6066999552373896,
+      "p_prime": 0.1868241890268322,
+      "ret_total": 4994,
+      "basis_n": 10896,
+      "volume_bits": 1.125530882083859
+    },
+    {
+      "panel": 2,
+      "family": "descriptor (best cut)",
+      "constraint": "NumHDonors",
+      "rho": 0.18236543909348446,
+      "sigma": 0.8657086223984143,
+      "fv_bits": 0.08242534930746745,
+      "p_prime": 0.2483596859201893,
+      "ret_total": 9297,
+      "basis_n": 10896,
+      "volume_bits": 0.22896144770469923
+    },
+    {
+      "panel": 2,
+      "family": "descriptor (best cut)",
+      "constraint": "NumHAcceptors",
+      "rho": 0.5031869688385269,
+      "sigma": 0.6131070366699702,
+      "fv_bits": 0.30343594741192664,
+      "p_prime": 0.22087531486146095,
+      "ret_total": 6352,
+      "basis_n": 10896,
+      "volume_bits": 0.7785157908691134
+    },
+    {
+      "panel": 2,
+      "family": "descriptor (best cut)",
+      "constraint": "NumRotatableBonds",
+      "rho": 0.32471671388101986,
+      "sigma": 0.7128344895936571,
+      "fv_bits": 0.0780742915913541,
+      "p_prime": 0.24892311708654222,
+      "ret_total": 7661,
+      "basis_n": 10896,
+      "volume_bits": 0.5081939821033562
+    },
+    {
+      "panel": 2,
+      "family": "descriptor (best cut)",
+      "constraint": "RingCount",
+      "rho": 0.0021246458923512845,
+      "sigma": 1.0,
+      "fv_bits": 0.0030684769615438438,
+      "p_prime": 0.25876951331496784,
+      "ret_total": 10890,
+      "basis_n": 10896,
+      "volume_bits": 0.0007946544078019081
+    },
+    {
+      "panel": 2,
+      "family": "descriptor (best cut)",
+      "constraint": "NumAromaticRings",
+      "rho": 0.018413597733711096,
+      "sigma": 0.9931863230921705,
+      "fv_bits": 0.01694913092390429,
+      "p_prime": 0.25692835295208083,
+      "ret_total": 10789,
+      "basis_n": 10896,
+      "volume_bits": 0.01423745650957025
+    },
+    {
+      "panel": 2,
+      "family": "descriptor (best cut)",
+      "constraint": "FractionCSP3",
+      "rho": 0.5995042492917847,
+      "sigma": 0.5022299306243806,
+      "fv_bits": 0.3265610736419016,
+      "p_prime": 0.21812921890067502,
+      "ret_total": 5185,
+      "basis_n": 10896,
+      "volume_bits": 1.0713827143114831
+    },
+    {
+      "panel": 2,
+      "family": "descriptor (best cut)",
+      "constraint": "HeavyAtomCount",
+      "rho": 0.46246458923512745,
+      "sigma": 0.5713577799801784,
+      "fv_bits": 0.08803463640112855,
+      "p_prime": 0.24763458401305058,
+      "ret_total": 6130,
+      "basis_n": 10896,
+      "volume_bits": 0.8298396294339274
+    },
+    {
+      "panel": 2,
+      "family": "descriptor (best cut)",
+      "constraint": "QED",
+      "rho": 0.44511331444759206,
+      "sigma": 0.6227700693756194,
+      "fv_bits": 0.1665064233876098,
+      "p_prime": 0.23764027904155294,
+      "ret_total": 6594,
+      "basis_n": 10896,
+      "volume_bits": 0.724572816341684
+    },
+    {
+      "panel": 2,
+      "family": "descriptor (best cut)",
+      "constraint": "LipinskiViolations",
+      "rho": 0.0995042492917847,
+      "sigma": 0.9072101090188305,
+      "fv_bits": 0.010717247977026787,
+      "p_prime": 0.25775390229069534,
+      "ret_total": 9866,
+      "basis_n": 10896,
+      "volume_bits": 0.14326141601757875
+    },
+    {
+      "panel": 2,
+      "family": "descriptor oracle",
+      "constraint": "all descriptors (oracle, in-sample)",
+      "rho": 0.7538951841359773,
+      "sigma": 0.5002477700693756,
+      "fv_bits": 1.0233699418854263,
+      "p_prime": 0.1468413268540038,
+      "ret_total": 4733,
+      "basis_n": 10896,
+      "volume_bits": 1.2029717812737075
+    },
+    {
+      "panel": 2,
+      "family": "canonical rule",
+      "constraint": "lipinski_ro5",
+      "rho": 0.24964589235127477,
+      "sigma": 0.6821110009910802,
+      "fv_bits": -0.13756506361178558,
+      "p_prime": 0.2779016393442623,
+      "ret_total": 7625,
+      "basis_n": 10896,
+      "volume_bits": 0.514989365787098
+    },
+    {
+      "panel": 2,
+      "family": "canonical rule",
+      "constraint": "mw_le500",
+      "rho": 0.16820113314447593,
+      "sigma": 0.744796828543112,
+      "fv_bits": -0.15938778993100913,
+      "p_prime": 0.28094725511302476,
+      "ret_total": 8361,
+      "basis_n": 10896,
+      "volume_bits": 0.3820512001871058
+    },
+    {
+      "panel": 2,
+      "family": "canonical rule",
+      "constraint": "qed_ge05",
+      "rho": 0.42067988668555245,
+      "sigma": 0.550792864222002,
+      "fv_bits": -0.07285088574993563,
+      "p_prime": 0.2689904636632687,
+      "ret_total": 6082,
+      "basis_n": 10896,
+      "volume_bits": 0.8411808869812732
+    },
+    {
+      "panel": 2,
+      "family": "canonical rule",
+      "constraint": "veber",
+      "rho": 0.0810906515580736,
+      "sigma": 0.8384539147670962,
+      "fv_bits": -0.1321910559604704,
+      "p_prime": 0.27715475809035567,
+      "ret_total": 9363,
+      "basis_n": 10896,
+      "volume_bits": 0.2187558453717047
+    },
+    {
+      "panel": 2,
+      "family": "canonical rule",
+      "constraint": "leadlike",
+      "rho": 0.9277620396600567,
+      "sigma": 0.06949950445986125,
+      "fv_bits": -0.05575446719787968,
+      "p_prime": 0.26666666666666666,
+      "ret_total": 765,
+      "basis_n": 10896,
+      "volume_bits": 3.8321950504320568
+    },
+    {
+      "panel": 2,
+      "family": "holdout",
+      "constraint": "holdout structure only (honest)",
+      "rho": 0.5892351274787535,
+      "sigma": 0.5339444995044599,
+      "fv_bits": 0.378376978126349,
+      "p_prime": 0.21206581352833637,
+      "ret_total": 5470,
+      "basis_n": 10896,
+      "volume_bits": 0.9941858703321523
+    },
+    {
+      "panel": 2,
+      "family": "holdout",
+      "constraint": "holdout structure + target (honest)",
+      "rho": 0.6944050991501416,
+      "sigma": 0.558597621407334,
+      "fv_bits": 0.8701889596233887,
+      "p_prime": 0.16064780342516755,
+      "ret_total": 5372,
+      "basis_n": 10896,
+      "volume_bits": 1.020267398584629
+    }
+  ]
+}

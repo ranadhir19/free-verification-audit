@@ -1,0 +1,149 @@
+{
+  "basis": "completed structure basis (descriptors_p2.csv); relational ceilings carried verbatim from 2026-12-05 join_checks_p2.json",
+  "nondegenerate": true,
+  "p2": 0.2590184947811756,
+  "p2_struct_basis": 0.2591776798825257,
+  "bar2_at_illustrative_point_bits": 1.853484429576141,
+  "best_honest_bits": 0.8701889596233887,
+  "best_honest_p_prime": 0.16064780342516755,
+  "join_i_best_honest_p_prime_lt_p2": true,
+  "structure_arms_all_p_prime_above_0.0882": true,
+  "structure_any_arm_clears_bar2": false,
+  "all_arms_incl_relational_p_prime_above_0.0882": false,
+  "ceilings_structure": {
+    "structure oracle": {
+      "bits": 1.0233699418854263,
+      "p_prime": 0.1468413268540038,
+      "identity_check": true
+    },
+    "holdout struct honest": {
+      "bits": 0.378376978126349,
+      "p_prime": 0.21206581352833637,
+      "identity_check": true
+    },
+    "holdout struct+tgt honest": {
+      "bits": 0.8701889596233887,
+      "p_prime": 0.16064780342516755,
+      "identity_check": true
+    },
+    "holdout struct oracle": {
+      "bits": 0.40909440598262165,
+      "p_prime": 0.20852991130401963,
+      "identity_check": true
+    },
+    "holdout struct+tgt oracle": {
+      "bits": 0.9293209682471061,
+      "p_prime": 0.15519765739385066,
+      "identity_check": true
+    },
+    "rule lipinski_ro5": {
+      "bits": -0.13756506361178558,
+      "p_prime": 0.2779016393442623,
+      "identity_check": true
+    },
+    "rule mw_le500": {
+      "bits": -0.15938778993100913,
+      "p_prime": 0.28094725511302476,
+      "identity_check": true
+    },
+    "rule qed_ge05": {
+      "bits": -0.07285088574993563,
+      "p_prime": 0.2689904636632687,
+      "identity_check": true
+    },
+    "rule veber": {
+      "bits": -0.1321910559604704,
+      "p_prime": 0.27715475809035567,
+      "identity_check": true
+    },
+    "rule leadlike": {
+      "bits": -0.05575446719787968,
+      "p_prime": 0.26666666666666666,
+      "identity_check": true
+    },
+    "descriptor MolWt": {
+      "bits": 0.3272726371783431,
+      "p_prime": 0.21804511278195488,
+      "identity_check": true
+    },
+    "descriptor MolLogP": {
+      "bits": 0.11661774092816178,
+      "p_prime": 0.24396180490544842,
+      "identity_check": true
+    },
+    "descriptor TPSA": {
+      "bits": 0.6066999552373896,
+      "p_prime": 0.1868241890268322,
+      "identity_check": true
+    },
+    "descriptor NumHDonors": {
+      "bits": 0.08242534930746745,
+      "p_prime": 0.2483596859201893,
+      "identity_check": true
+    },
+    "descriptor NumHAcceptors": {
+      "bits": 0.30343594741192664,
+      "p_prime": 0.22087531486146095,
+      "identity_check": true
+    },
+    "descriptor NumRotatableBonds": {
+      "bits": 0.0780742915913541,
+      "p_prime": 0.24892311708654222,
+      "identity_check": true
+    },
+    "descriptor RingCount": {
+      "bits": 0.0030684769615438438,
+      "p_prime": 0.25876951331496784,
+      "identity_check": true
+    },
+    "descriptor NumAromaticRings": {
+      "bits": 0.01694913092390429,
+      "p_prime": 0.25692835295208083,
+      "identity_check": true
+    },
+    "descriptor FractionCSP3": {
+      "bits": 0.3265610736419016,
+      "p_prime": 0.21812921890067502,
+      "identity_check": true
+    },
+    "descriptor HeavyAtomCount": {
+      "bits": 0.08803463640112855,
+      "p_prime": 0.24763458401305058,
+      "identity_check": true
+    },
+    "descriptor QED": {
+      "bits": 0.1665064233876098,
+      "p_prime": 0.23764027904155294,
+      "identity_check": true
+    },
+    "descriptor LipinskiViolations": {
+      "bits": 0.010717247977026787,
+      "p_prime": 0.25775390229069534,
+      "identity_check": true
+    }
+  },
+  "ceilings_relational_carried_2026-12-05": {
+    "mol_seen (relational)": {
+      "bits": 1.9284024239417878,
+      "p_prime": 0.08411214953271028,
+      "identity_check": true
+    },
+    "potent_ge1 (relational)": {
+      "bits": 1.706010002605355,
+      "p_prime": 0.0967741935483871,
+      "identity_check": true
+    },
+    "tractability >=0.5": {
+      "bits": null,
+      "p_prime": 0.2590184947811756,
+      "identity_check": "vacuous (bits undefined)"
+    },
+    "tractability >=0.7": {
+      "bits": 0.13883227808714688,
+      "p_prime": 0.240981240981241,
+      "identity_check": true
+    }
+  },
+  "structure_resolution_rate_post": 0.9976194836110602,
+  "structure_resolution_rate_pre": 0.9994059217717789
+}

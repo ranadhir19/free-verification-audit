@@ -1,0 +1,74 @@
+{
+  "structure_only": {
+    "auc_train": 0.6344786510313025,
+    "auc_test": 0.5980706221906524,
+    "honest": {
+      "train_cut": 0.8317895765832342,
+      "direction": ">=",
+      "train_rho": 0.6819880418535127,
+      "train_sigma": 0.5016309618266772,
+      "train_bits": 0.657545381441052,
+      "rho": 0.5892351274787535,
+      "sigma": 0.5339444995044599,
+      "p_prime": 0.21206581352833637,
+      "bits": 0.378376978126349,
+      "ret_true": 4310,
+      "ret_wrong": 1160,
+      "ret_total": 5470,
+      "tot_true": 8072,
+      "tot_wrong": 2824
+    },
+    "oracle": {
+      "rho": 0.6087110481586402,
+      "sigma": 0.5195738354806739,
+      "p_prime": 0.20852991130401963,
+      "bits": 0.40909440598262165,
+      "ret_true": 4194,
+      "ret_wrong": 1105,
+      "ret_total": 5299,
+      "tot_true": 8072,
+      "tot_wrong": 2824,
+      "cut": 0.8339891712026543,
+      "direction": ">="
+    },
+    "n_train": 42057,
+    "n_test": 10896
+  },
+  "structure_target": {
+    "auc_train": 0.7040231303195582,
+    "auc_test": 0.6738599900821782,
+    "honest": {
+      "train_cut": 0.8431509790007198,
+      "direction": ">=",
+      "train_rho": 0.7879920279023418,
+      "train_sigma": 0.5031884569044051,
+      "train_bits": 1.2469803120983447,
+      "rho": 0.6944050991501416,
+      "sigma": 0.558597621407334,
+      "p_prime": 0.16064780342516755,
+      "bits": 0.8701889596233887,
+      "ret_true": 4509,
+      "ret_wrong": 863,
+      "ret_total": 5372,
+      "tot_true": 8072,
+      "tot_wrong": 2824
+    },
+    "oracle": {
+      "rho": 0.7372521246458923,
+      "sigma": 0.5003716551040635,
+      "p_prime": 0.15519765739385066,
+      "bits": 0.9293209682471061,
+      "ret_true": 4039,
+      "ret_wrong": 742,
+      "ret_total": 4781,
+      "tot_true": 8072,
+      "tot_wrong": 2824,
+      "cut": 0.8545226208118171,
+      "direction": ">="
+    },
+    "n_train": 42057,
+    "n_test": 10896
+  },
+  "train_basis": "structure-resolved pre edges",
+  "test_basis": "structure-resolved post edges"
+}

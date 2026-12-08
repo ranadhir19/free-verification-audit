@@ -1,0 +1,10 @@
+overlap molecules: 843
+recomputed: 843; parse failures on recompute: 0
+{
+  "cells_compared": 10116,
+  "cells_exactly_equal": 9102,
+  "cells_matching_at_6dp_printed_precision": 10116,
+  "max_abs_diff_overall": 1.1368683772161603e-13,
+  "verdict": "PASS"
+}
+wrote /home/hatch/workspace/goals/10-journal-papers-submitted-to-good-journals/hidden_files/paper_fv_work/run_2026-12-07/structure_completion/logs/k2_reproduction_check.json

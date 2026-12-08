@@ -1,0 +1,49 @@
+p2 = 0.2590 [0.251, 0.267]
+boot rule_ro5           mol [-0.175, -0.099] (valid 2000) tgt [-0.449, +0.141] (valid 2000)
+boot rule_mw            mol [-0.191, -0.127] (valid 2000) tgt [-0.322, +0.003] (valid 2000)
+boot rule_qed           mol [-0.126, -0.021] (valid 2000) tgt [-0.472, +0.441] (valid 2000)
+boot rule_veber         mol [-0.153, -0.112] (valid 2000) tgt [-0.235, +0.046] (valid 2000)
+boot rule_leadlike      mol [-0.276, +0.172] (valid 2000) tgt [-1.628, +0.463] (valid 2000)
+boot oracle             mol [+0.929, +1.127] (valid 2000) tgt [+0.625, +1.199] (valid 2000)
+boot holdout_struct     mol [+0.307, +0.446] (valid 2000) tgt [-0.062, +1.122] (valid 2000)
+boot holdout_struct_tgt mol [+0.790, +0.961] (valid 2000) tgt [+0.405, +1.274] (valid 2000)
+
+Panel-2 structure rescue ceilings (completed basis):
+  structure oracle                           bits=+1.0234 p'=0.1468 identity PASS
+  holdout struct honest                      bits=+0.3784 p'=0.2121 identity PASS
+  holdout struct+tgt honest                  bits=+0.8702 p'=0.1606 identity PASS
+  holdout struct oracle                      bits=+0.4091 p'=0.2085 identity PASS
+  holdout struct+tgt oracle                  bits=+0.9293 p'=0.1552 identity PASS
+  rule lipinski_ro5                          bits=-0.1376 p'=0.2779 identity PASS
+  rule mw_le500                              bits=-0.1594 p'=0.2809 identity PASS
+  rule qed_ge05                              bits=-0.0729 p'=0.2690 identity PASS
+  rule veber                                 bits=-0.1322 p'=0.2772 identity PASS
+  rule leadlike                              bits=-0.0558 p'=0.2667 identity PASS
+  descriptor MolWt                           bits=+0.3273 p'=0.2180 identity PASS
+  descriptor MolLogP                         bits=+0.1166 p'=0.2440 identity PASS
+  descriptor TPSA                            bits=+0.6067 p'=0.1868 identity PASS
+  descriptor NumHDonors                      bits=+0.0824 p'=0.2484 identity PASS
+  descriptor NumHAcceptors                   bits=+0.3034 p'=0.2209 identity PASS
+  descriptor NumRotatableBonds               bits=+0.0781 p'=0.2489 identity PASS
+  descriptor RingCount                       bits=+0.0031 p'=0.2588 identity PASS
+  descriptor NumAromaticRings                bits=+0.0169 p'=0.2569 identity PASS
+  descriptor FractionCSP3                    bits=+0.3266 p'=0.2181 identity PASS
+  descriptor HeavyAtomCount                  bits=+0.0880 p'=0.2476 identity PASS
+  descriptor QED                             bits=+0.1665 p'=0.2376 identity PASS
+  descriptor LipinskiViolations              bits=+0.0107 p'=0.2578 identity PASS
+{
+  "basis": "completed structure basis (descriptors_p2.csv); relational ceilings carried verbatim from 2026-12-05 join_checks_p2.json",
+  "nondegenerate": true,
+  "p2": 0.2590184947811756,
+  "p2_struct_basis": 0.2591776798825257,
+  "bar2_at_illustrative_point_bits": 1.853484429576141,
+  "best_honest_bits": 0.8701889596233887,
+  "best_honest_p_prime": 0.16064780342516755,
+  "join_i_best_honest_p_prime_lt_p2": true,
+  "structure_arms_all_p_prime_above_0.0882": true,
+  "structure_any_arm_clears_bar2": false,
+  "all_arms_incl_relational_p_prime_above_0.0882": false,
+  "structure_resolution_rate_post": 0.9976194836110602,
+  "structure_resolution_rate_pre": 0.9994059217717789
+}
+PANEL2 STRUCTURE COMPLETION — STAGE 2 DONE

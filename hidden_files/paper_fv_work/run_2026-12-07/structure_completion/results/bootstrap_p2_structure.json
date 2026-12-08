@@ -1,0 +1,130 @@
+{
+  "rule_ro5": {
+    "by_molecule": {
+      "lo": -0.17521601175886242,
+      "hi": -0.09899688739060228,
+      "valid": 2000,
+      "skipped": 0,
+      "n_clusters": 9812
+    },
+    "by_target": {
+      "lo": -0.44910417087520826,
+      "hi": 0.14120855392826334,
+      "valid": 2000,
+      "skipped": 0,
+      "n_clusters": 8
+    }
+  },
+  "rule_mw": {
+    "by_molecule": {
+      "lo": -0.19106819474937867,
+      "hi": -0.12737875329907977,
+      "valid": 2000,
+      "skipped": 0,
+      "n_clusters": 9812
+    },
+    "by_target": {
+      "lo": -0.32227468277511234,
+      "hi": 0.003296135021132819,
+      "valid": 2000,
+      "skipped": 0,
+      "n_clusters": 8
+    }
+  },
+  "rule_qed": {
+    "by_molecule": {
+      "lo": -0.12562045710525674,
+      "hi": -0.020517127598409353,
+      "valid": 2000,
+      "skipped": 0,
+      "n_clusters": 9812
+    },
+    "by_target": {
+      "lo": -0.47215062968749755,
+      "hi": 0.44146623272729685,
+      "valid": 2000,
+      "skipped": 0,
+      "n_clusters": 8
+    }
+  },
+  "rule_veber": {
+    "by_molecule": {
+      "lo": -0.15338297243264912,
+      "hi": -0.11198255348621562,
+      "valid": 2000,
+      "skipped": 0,
+      "n_clusters": 9812
+    },
+    "by_target": {
+      "lo": -0.23456700673534245,
+      "hi": 0.04553358873570721,
+      "valid": 2000,
+      "skipped": 0,
+      "n_clusters": 8
+    }
+  },
+  "rule_leadlike": {
+    "by_molecule": {
+      "lo": -0.27582646644242753,
+      "hi": 0.17230732112735986,
+      "valid": 2000,
+      "skipped": 0,
+      "n_clusters": 9812
+    },
+    "by_target": {
+      "lo": -1.6279851278990627,
+      "hi": 0.4633987853077709,
+      "valid": 2000,
+      "skipped": 0,
+      "n_clusters": 8
+    }
+  },
+  "oracle": {
+    "by_molecule": {
+      "lo": 0.9287791866905741,
+      "hi": 1.1269017556293044,
+      "valid": 2000,
+      "skipped": 0,
+      "n_clusters": 9812
+    },
+    "by_target": {
+      "lo": 0.6249687243433227,
+      "hi": 1.198924842794223,
+      "valid": 2000,
+      "skipped": 0,
+      "n_clusters": 8
+    }
+  },
+  "holdout_struct": {
+    "by_molecule": {
+      "lo": 0.3071040003943367,
+      "hi": 0.4462289755953464,
+      "valid": 2000,
+      "skipped": 0,
+      "n_clusters": 9812
+    },
+    "by_target": {
+      "lo": -0.06186148383341243,
+      "hi": 1.1216244220806835,
+      "valid": 2000,
+      "skipped": 0,
+      "n_clusters": 8
+    }
+  },
+  "holdout_struct_tgt": {
+    "by_molecule": {
+      "lo": 0.7901726391121464,
+      "hi": 0.9605316057467352,
+      "valid": 2000,
+      "skipped": 0,
+      "n_clusters": 9812
+    },
+    "by_target": {
+      "lo": 0.4054265103236179,
+      "hi": 1.273547327213925,
+      "valid": 2000,
+      "skipped": 0,
+      "n_clusters": 8
+    }
+  }
+}

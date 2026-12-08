@@ -1,0 +1,17 @@
+  [PASS] post-edge resolution rate 10896/10922 = 0.997619
+  [PASS] pre-edge resolution rate 42057/42082 = 0.999406
+  [PASS] p2 from raw post labels p2=0.259018
+  [PASS] structure-basis counts edges=10896 potent=8072 wrong=2824
+  [PASS] static bar B2(0.0882) bits=1.8535 rho*=0.7233
+  [PASS] table5 descriptor sweeps (fresh sweep, all 12) failures=[]
+  [PASS] table5 oracle sweep on deposited scores bits=+1.0234 p'=0.1468
+  [PASS] table6 canonical rules from raw descriptors failures=[]
+  [PASS] table7 structure_only honest (fresh train sweep + raw test counts) bits=+0.3784 p'=0.2121
+  [PASS] table7 structure_only oracle (fresh test sweep) bits=+0.4091 p'=0.2085
+  [PASS] table7 structure_target honest (fresh train sweep + raw test counts) bits=+0.8702 p'=0.1606
+  [PASS] table7 structure_target oracle (fresh test sweep) bits=+0.9293 p'=0.1552
+  [PASS] all structure rescue-ceiling Lemma-1 identities failures=[]
+  [PASS] join (i): best honest arm p'2 < p2 (raw numbers) p'=0.160648 vs p2=0.259018
+  [PASS] join (ii, structure arms): every positive-bits arm p' > 0.0882 min p' among positive-bits structure arms = 0.1468
+
+OVERALL PASS
